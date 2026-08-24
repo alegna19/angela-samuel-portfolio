@@ -9,10 +9,15 @@ const Hero = () => {
             <h1 className="text-6xl font-lobster">Angela Samuel</h1>
           </div>
           <h2 className="mt-4 text-6xl font-serif">Software Engineer</h2>
-          <p className="mt-5 text-lg">
-            Building digital experiences with React & TypeScript
+          <p className="mt-5 text-lg font-medium text-[#342d26]">
+            Building web experiences with React & TypeScript
           </p>
-          <a href="#projects"></a>
+          <a
+            href="#projects"
+            className="mt-8 inline-block bg-[#c65f32] px-6 py-3 font-medium text-[#f7edda] shadow-md"
+          >
+            View My Work
+          </a>
         </div>
         <div className="flex w-1/2 justify-center">
           <div className="relative rounded-full bg-[#f2e3c4] p-3 shadow-md">
