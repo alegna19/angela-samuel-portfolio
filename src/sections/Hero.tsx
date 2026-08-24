@@ -1,4 +1,5 @@
 import profilePhoto from "../assets/images/profile.jpg";
+import developerDesk from "../assets/images/developer-desk.png";
 
 const Hero = () => {
   return (
@@ -19,17 +20,24 @@ const Hero = () => {
             View My Work
           </a>
         </div>
-        <div className="flex w-1/2 justify-center">
-          <div className="relative rounded-full bg-[#f2e3c4] p-3 shadow-md">
-            <img
-              src={profilePhoto}
-              alt="Angela Samuel"
-              className="h-80 w-80 rounded-full object-cover object-[center_25%]"
-            />
-            <div className="absolute -top-4 -right-12 rounded-full bg-[#f2e3c4] px-5 py-3 shadow-md">
-              <span className="font-serif text-2xl">Hello!</span>
+        <div className="relative h-[420px] w-1/2">
+          <div className="absolute top-0 right-8">
+            <div className="relative rounded-full bg-[#f2e3c4] p-3 shadow-md">
+              <img
+                src={profilePhoto}
+                alt="Angela Samuel"
+                className="h-80 w-80 rounded-full object-cover object-[center_25%]"
+              />
+              <div className="absolute -top-4 -right-12 rounded-full bg-[#f2e3c4] px-5 py-3 shadow-md">
+                <span className="font-serif text-2xl">Hello!</span>
+              </div>
             </div>
           </div>
+          <img
+            src={developerDesk}
+            alt="Retro Developer Desk"
+            className="absolute top-48 left-8 w-96"
+          />
         </div>
       </div>
     </section>
